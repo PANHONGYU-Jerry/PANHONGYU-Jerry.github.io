@@ -9,4 +9,4 @@ University of Chinese Academy of Sciences, Zidong Taichu Large Model Research Ce
 AI Astronomy
 
 ## Contact
-你的注册邮箱（填你OpenReview用的邮箱）
+panhonvgyu2025@ia.ac.cn
